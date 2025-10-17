@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegraBOImporter", "IntegraBOImporter.csproj", "{C8A61A47-8C3D-4435-A8F3-5A26F0DA1EA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegraBOImporter.Data", "..\OrderImporter.Data\IntegraBOImporter.Data.csproj", "{EAD8487C-6B28-48BC-B01F-8E21C5742162}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8A61A47-8C3D-4435-A8F3-5A26F0DA1EA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8A61A47-8C3D-4435-A8F3-5A26F0DA1EA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8A61A47-8C3D-4435-A8F3-5A26F0DA1EA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8A61A47-8C3D-4435-A8F3-5A26F0DA1EA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAD8487C-6B28-48BC-B01F-8E21C5742162}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAD8487C-6B28-48BC-B01F-8E21C5742162}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAD8487C-6B28-48BC-B01F-8E21C5742162}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAD8487C-6B28-48BC-B01F-8E21C5742162}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E836A3D2-2FD2-4B2A-B929-14C5C8165406}
+	EndGlobalSection
+EndGlobal
